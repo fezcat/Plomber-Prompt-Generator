@@ -50,13 +50,5 @@ POST /api/generate-prompt
 
 The endpoint should return the same shape as `GeneratedPrompt` so the frontend can swap from mock generation to real model output without changing UI components.
 
----
-title: Prompt Generator
-emoji: 🎨
-colorFrom: blue
-colorTo: purple
-sdk: static
-app_build_command: npm run build
-app_file: dist/index.html
-pinned: false
+
 ---
